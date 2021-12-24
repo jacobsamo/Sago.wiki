@@ -1,5 +1,14 @@
 # Welcome to my wiki page for my documentation of my addon 
 
+Hi my names Jacob and I have created this addon I'm new to the blender API and just getting back into coding/ Python so This addon isn't very good at all it's still a work in progress if you have any ideas for the addon please let me know. hope you enjoy what I have coded
+
+Contact info
+Email: jacob35422@gmail.com
+Discord: Eirfire#3394
+Instagram: https://www.instagram.com/eirfire/
+Twitter: https://mobile.twitter.com/Eirfire1
+
+
 
 ## Operators
 > Monkey grid 
@@ -17,7 +26,7 @@
 ## Menus 
 > Pie menu 
   Hotkey: Mouse Button 4
-  At the moment you can only subdivide you mesh 
+  At the moment you can only subdivide your mesh 
 
 
 
