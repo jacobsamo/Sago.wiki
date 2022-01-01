@@ -8,6 +8,11 @@ Discord: Eirfire#3394
 Instagram: https://www.instagram.com/eirfire/
 Twitter: https://mobile.twitter.com/Eirfire1
 
+## IMPORT
+
+1. This addon only really works for rendering animations at the moment further support for single image renders will be added in the future.
+2. Make sure you save all the files on your computer before you render out the animation as loss of files from other software might happen if does occur I take no responsibility for the loss of any files.
+3. when you reopen your blend file make sure to turn off the check box this will hopefully be fixed in future versions.
 
 
 ## Operators
@@ -15,11 +20,10 @@ Twitter: https://mobile.twitter.com/Eirfire1
   this simple operator adds a gird on monkeys you can change how many you want on the x and y direction and change the scale 
 
 ## Panels 
-> Test NPanel
+> Sago Panel
   here you can add cubes, spheres, monkey grid and subdivide a mesh 
 > Render and shutdown 
-  will soon be added to the TestPanel 
-  when the check box is checked when you render an image or animation and it is completed your computer will shut down  
+  
 
 
 
