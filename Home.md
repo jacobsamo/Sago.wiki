@@ -21,9 +21,9 @@ Twitter: https://mobile.twitter.com/Eirfire1
 
 ## Panels 
 > Sago Panel
-  here you can add cubes, spheres, monkey grid and subdivide a mesh 
-> Render and shutdown 
-  
+  here you can add cubes, spheres, monkey grid, and subdivide a mesh, once a render of an animation close blender or shut down your computer 
+Read More[Panels](https://github.com/Eirfire/Sago-Extra-Render-Addon/wiki/Panels)
+
 
 
 
