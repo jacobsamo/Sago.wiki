@@ -21,8 +21,16 @@ Twitter: https://mobile.twitter.com/Eirfire1
 
 ## Panels 
 > Sago Panel
-  here you can add cubes, spheres, monkey grid, and subdivide a mesh, once a render of an animation close blender or shut down your computer 
-Read More[Panels](https://github.com/Eirfire/Sago-Extra-Render-Addon/wiki/Panels)
+### A Mix Of Random Things
+Here you can add a cube, sphere, monkey grid and subdivide your mesh
+### Extra Render Settings
+Here you can close blender or shut down your computer after a render this works only really works for animations as it doesn't save your image once completed
+
+1. Close blender
+will close blender once the rendering of the animations is done
+
+2. Shutdown computer
+will shut down your computer once the rendering of the animations is done
 
 
 
